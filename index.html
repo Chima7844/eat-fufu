@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EAT FUFU. Move different.</title>
+<meta name="description" content="EAT FUFU. MOVE DIFFERENT. The Eat Fufu tee in five colours, sizes S to XXL. Order on WhatsApp or pay online.">
+<meta property="og:title" content="EAT FUFU. MOVE DIFFERENT.">
+<meta property="og:description" content="The Eat Fufu tee in five colours, sizes S to XXL.">
+<style>
+@font-face{font-family:Montserrat;font-weight:400;font-style:normal;font-display:swap;src:url(fonts/Montserrat-Regular.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:500;font-style:normal;font-display:swap;src:url(fonts/Montserrat-Medium.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/Montserrat-SemiBold.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:700;font-style:normal;font-display:swap;src:url(fonts/Montserrat-Bold.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:800;font-style:normal;font-display:swap;src:url(fonts/Montserrat-ExtraBold.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:800;font-style:italic;font-display:swap;src:url(fonts/Montserrat-ExtraBoldItalic.woff2) format("woff2")}
+:root{--yel:#fbc30b;--cri:#dc0441;--ink:#121111;--paper:#fff;--wall:#f1efec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:59px}
+body{margin:0;color-scheme:light;background:var(--paper);color:var(--ink);font:400 16px/1.55 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;font-style:italic;letter-spacing:-.025em;line-height:1.05;margin:0;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,46px)}p{margin:0}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cri);outline-offset:3px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 28px;border-radius:99px;background:#fff;color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;transition:transform .2s,background .2s,color .2s}
+.pill:hover{transform:translateY(-2px);background:var(--ink);color:#fff}
+.line-b{background:none;box-shadow:inset 0 0 0 2px var(--ink)}#selar{border-radius:0;width:100%;margin-top:8px}#order .pill{margin:0 6px 8px 0}.pill.dark{background:var(--ink);color:#fff}.pill.dark:hover{background:var(--cri)}
+.glass{position:absolute;left:0;top:0;border-radius:50%;pointer-events:none;opacity:0;will-change:transform;background:conic-gradient(from 20deg,#ff2d7a,#fbc30b,#5cf0c8,#4a7dff,#c94bff,#ff2d7a,#fff3b0,#ff2d7a);-webkit-mask:radial-gradient(closest-side,transparent 74%,#000 82%,#0008 93%,transparent);mask:radial-gradient(closest-side,transparent 74%,#000 82%,#0008 93%,transparent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:var(--ink);color:#fff;text-align:center;padding:7px 16px;font-size:15px}
+.note a{white-space:nowrap}
+header{position:sticky;top:0;z-index:20;background:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:6px max(16px,3vw);border-bottom:1px solid #0001}
+nav{display:flex;gap:clamp(12px,2vw,26px)}nav a{text-decoration:none;padding:10px 0;font-weight:600;font-size:15px}nav a:hover{color:var(--cri)}
+.logo svg{display:block;height:28px;width:117px;fill:var(--cri)}
+.icons{display:flex;justify-content:flex-end;gap:4px}.icons>*{width:46px;height:46px;display:grid;place-items:center;position:relative;color:var(--ink)}
+.icons svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+#count{position:absolute;top:2px;right:0;min-width:20px;height:20px;border-radius:10px;background:var(--cri);color:#fff;font-size:13px;font-weight:700;line-height:20px;text-align:center;padding:0 5px}
+@media(max-width:640px){html{scroll-padding-top:114px}header{grid-template-columns:auto 1fr}nav{grid-row:2;grid-column:1/-1;justify-content:space-between;border-top:1px solid #0001;margin-top:4px}nav a{padding:8px 4px}}
+</style>
+<div class="note">Order on WhatsApp <a href="https://wa.me/2347065400719">0706 540 0719</a></div>
+<header id="home">
+  <nav aria-label="Main"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#details">Details</a><a href="#order">Order</a></nav>
+  <a class="logo" href="#home" aria-label="Eat Fufu, home"><svg viewBox="0 0 2874 690"><path fill-rule="evenodd" d="M0 0V690H459L474 608H612L627 690H778L634 0H455L333 583H150V398H306V291H150V107H331V0zM544 221L594 501H494zM742 0V107H848V690H998V107H1105V0zM1565 0H1234V690H1384V398H1540V291H1384V107H1565zM1572 0V585C1572 655 1617 690 1692 690H1832C1907 690 1952 655 1952 585V0H1802V560C1802 576 1796 583 1782 583H1742C1728 583 1722 576 1722 560V0zM2311 0H1980V690H2130V398H2286V291H2130V107H2311zM2318 0V585C2318 655 2363 690 2438 690H2578C2653 690 2698 655 2698 585V0H2548V560C2548 576 2542 583 2528 583H2488C2474 583 2468 576 2468 560V0zM2727 550H2874V690H2727z"/></svg></a>
+  <div class="icons">
+    <a href="https://wa.me/2347065400719" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8.300 18.900z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.800-2.200-1.100-1 .9c-1-.4-1.900-1.300-2.300-2.300l.9-1L10.800 7.500z"/></svg></a>
+    <button id="bagBtn" aria-label="Open bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4z"/><path d="M8.500 10V7a3.500 3.500 0 0 1 7 0v3"/></svg><span id="count">0</span></button>
+  </div>
+</header>
+
+<style>
+#hero{position:relative;height:clamp(560px,52vw,720px);overflow:hidden;background:var(--yel);isolation:isolate}
+.scene{position:absolute;inset:0;overflow:hidden}
+.scene.a{background:radial-gradient(circle at 50% 35%,#ffd23a,#fbc30b 45%,#eea800)}
+.scene.b{background:radial-gradient(circle at 50% 35%,#ff2560,#dc0441 48%,#a3002e);clip-path:circle(0 at 50% 50%)}
+.scene i{position:absolute;left:47%;top:.04em;transform:translateX(-50%);letter-spacing:-.06em;font:italic 800 clamp(60px,12.7vw,232px)/1 Montserrat,Arial,sans-serif;white-space:nowrap}
+.a i{color:#dc0441}.b i{color:#fbc30b}
+.scene img{position:absolute;max-width:none;filter:drop-shadow(0 24px 26px #0005)}
+.scene .l{left:-1%;bottom:-6%;height:92%}.scene .r{right:0;top:7%;height:138%}
+.b .l{left:0;bottom:-24%;height:112%}
+
+#hero .hd{position:absolute;left:47%;top:calc(clamp(60px,12.7vw,232px) + 6px);white-space:nowrap;transform:translateX(-50%);z-index:3;margin:0;text-align:center;font-weight:800;font-style:italic;line-height:.98;letter-spacing:-.04em;text-transform:uppercase;font-size:clamp(24px,4vw,72px)}
+.a .hd{color:var(--ink)}.b .hd{color:#fff}
+#hero button.sw{position:absolute;z-index:4;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;border:3px solid #fff;background:linear-gradient(135deg,#121111 50%,#fff 50%);box-shadow:0 6px 18px #0004}
+@media(max-width:820px){.scene .l{display:none}.scene .r{right:auto;left:50%;transform:translateX(-50%);top:auto;bottom:2%;height:calc(96% - 32vw)}#hero{height:660px}.scene i{font-size:17.6vw!important;top:.14em;left:50%!important}#hero .hd{left:50%;top:21vw;font-size:8.6vw}}
+</style>
+<section id="hero" aria-label="Eat Fufu T-shirt">
+  <div class="scene a"><i aria-hidden="true">EAT FUFU.</i><img class="l" src="img/woman.webp" alt="Woman wearing the black Eat Fufu tee"><img class="r" src="img/pair-black.webp" alt="Two people wearing the black Eat Fufu tee"><h1 class="hd">Move different.</h1></div>
+  <div class="scene b" aria-hidden="true"><i>EAT FUFU.</i><img class="l" src="img/duo.webp" alt=""><img class="r" src="img/pair-white.webp" alt=""><p class="hd">Move different.</p></div>
+  <div class="glass"></div>
+
+  <button class="sw" aria-label="Switch between black and white tees" title="Black / white"></button>
+</section>
+
+<style>
+#details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding-top:4px}
+#details img{display:block;width:100%;height:auto}
+@media(min-width:701px){#details{grid-template-columns:.6659fr .6659fr .8fr!important}}
+@media(max-width:700px){#details{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="details" aria-label="Details">
+  <img src="img/close-full.webp" width="1100" height="1652" alt="Hands framing the backflip artwork on a black Eat Fufu tee">
+  <img src="img/back-full.webp" width="1100" height="1652" alt="Two people in black Eat Fufu tees, one showing EAT FUFU. across the back">
+  <img src="img/pack-full.webp" width="1100" height="1375" alt="Black Eat Fufu tee packed in its hanging sleeve">
+</section>
+
+<style>
+#shop{position:relative;overflow:hidden;background:var(--ink);--side:380px;--ez:cubic-bezier(.7,0,.15,1)}
+#panels{display:flex;height:clamp(600px,86vh,780px);transition:margin-right .75s var(--ez)}
+.pan{position:relative;flex:1 1 0;overflow:hidden;cursor:pointer;transition:flex-grow .75s var(--ez)}
+.pan.lit{flex-grow:1.32}
+.pan::after{content:"";position:absolute;inset:0;background:#0b0a0a;opacity:.42;transition:opacity .45s;pointer-events:none}
+.pan.lit::after{opacity:0}
+.fig{position:absolute;left:50%;top:0;height:91.500%;aspect-ratio:3/4;transform:translateX(-50%);transition:left .75s var(--ez),height .75s var(--ez)}
+/* the wall runs 1.9 photo-heights left of the model, 1.1 right, and 12% below */
+.fig img{position:absolute;top:0;left:-203.333%;width:400%;height:112%;max-width:none}
+.hit{position:absolute;inset:0;z-index:2;width:100%;padding:0}.hit:focus-visible{outline-offset:-6px;outline-color:#fff}
+.ttl{position:absolute;z-index:3;top:50%;left:6%;margin:0;color:#fff;font:800 clamp(40px,6.2vw,88px)/.94 Montserrat,Arial,sans-serif;letter-spacing:-.05em;text-shadow:0 8px 30px #0003;pointer-events:none;transform:translateY(-50%)}
+.ttl span{display:block;opacity:0;transform:translateX(-70px);transition:opacity .3s,transform .3s}.ttl span+span{transform:translateX(-120px)}
+.spot{position:absolute;z-index:4;width:44px;height:44px;margin:-22px;padding:0;opacity:0;transform:scale(0);pointer-events:none;transition:transform .35s,opacity .35s}
+.spot::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#fff;border:7px solid var(--ink);box-shadow:0 0 0 3px #fff}
+.spot::after{content:"";position:absolute;inset:8px;border-radius:50%;border:2px solid #fff;animation:ping 1.8s infinite}@keyframes ping{to{transform:scale(1.9);opacity:0}}
+.spot b{position:absolute;right:46px;top:50%;transform:translate(12px,-50%);text-align:left;width:max-content;max-width:190px;background:#fff;color:var(--ink);font-size:14px;line-height:1.3;padding:9px 13px;opacity:0;transition:.2s;pointer-events:none;box-shadow:0 12px 30px #0004}
+.spot:hover b,.spot:focus-visible b,.spot.on b{opacity:1;transform:translateY(-50%)}
+.ink .ttl{color:var(--ink);text-shadow:none}
+#bar{position:absolute;z-index:5;left:4.5%;right:4.5%;bottom:0;background:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:10px 26px;min-height:74px;transition:transform .5s,visibility .5s}
+#bar>button{justify-self:start;font-weight:700;font-size:14px;min-height:44px;text-decoration:underline;text-underline-offset:5px;padding:0;text-align:left}
+#bar strong{font-weight:800;font-size:clamp(22px,2.6vw,32px);letter-spacing:-.05em;color:var(--cri);white-space:nowrap}
+.step{justify-self:end;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}.step i{display:block;width:90px;height:3px;background:#0002}.step u{display:block;height:100%;width:16.667%;background:var(--ink);transition:transform .4s}
+.step button{width:44px;height:44px;font-size:20px;font-weight:600;padding:0}
+#bk{position:absolute;z-index:6;left:0;bottom:0;background:#fff;font-weight:700;padding:0 26px;height:62px;transform:translateY(100%);transition:transform .4s;visibility:hidden}
+#side{position:absolute;z-index:4;top:0;right:0;bottom:0;width:var(--side);background:#fff;transform:translateX(100%);visibility:hidden;transition:transform .75s var(--ez),visibility 0s .75s;overflow:auto;padding:22px 26px 24px;display:flex;flex-direction:column;gap:13px}
+#side>*{flex:none}#side h2{font-size:26px;font-style:normal}.pr{font-weight:600;font-size:18px;color:var(--cri)}
+#box{position:relative;background:#eceaea;margin:0 -26px;padding:4px 26px}#big{display:block;height:230px;aspect-ratio:600/530;margin:auto;touch-action:pan-y;cursor:grab}#big:active{cursor:grabbing}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}legend{padding:0 0 7px;font-weight:700;font-size:14px}
+.opt{min-width:46px;min-height:44px;padding:6px 11px;border:1.5px solid #0003;background:#fff;font-weight:600;font-size:15px}.opt[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+#fCol .opt{width:58px;height:58px;min-width:0;padding:0;border-radius:50%;background:#eceaea;overflow:hidden;border:2.5px solid transparent}#fCol .opt[aria-pressed=true]{border-color:var(--cri)}#fCol img{width:48px;height:42px;margin:auto}#fCol{gap:6px}
+#fSide{position:absolute;right:12px;bottom:10px;flex-direction:column;gap:4px}#fSide .opt{font-size:13px}
+.buy{display:flex;gap:8px}.buy .pill{flex:1;border-radius:0;padding:10px 12px}#say{min-height:22px;font-weight:600;font-size:14px;color:var(--cri)}
+.qty{display:flex;align-items:center;background:#fff;border:1.5px solid var(--ink)}.qty button{width:44px;height:46px;font-size:20px;padding:0}.qty output{width:24px;text-align:center;font-weight:700}
+#shop.open .pan{cursor:default}#shop.open .pan:not(.lit){flex-grow:.0001}#shop.open .lit .fig{left:66%;height:98%}#shop.open .hit{pointer-events:none}
+#shop.open .lit .ttl span{opacity:1;transform:none;transition:opacity .5s .45s,transform .7s .4s cubic-bezier(.2,.8,.2,1)}#shop.open .lit .ttl span+span{transition-delay:.55s,.5s}
+#shop.open .lit .spot{opacity:1;transform:none;pointer-events:auto;transition-delay:.9s}
+#shop.open #bar{transform:translateY(110%);visibility:hidden}#shop.open #bk{transform:none;visibility:visible;transition-delay:.4s,0s}
+#shop.open #side{transform:none;visibility:visible;transition-delay:0s}
+@media(min-width:861px){#shop.open #panels{margin-right:var(--side)}}
+@media(max-width:860px){
+#panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:auto}.pan{height:clamp(270px,72vw,440px)}.pan::after{opacity:.2}
+#shop:not(.open) .pan:last-child:nth-child(odd){grid-column:1/-1}
+#bar{position:static;padding:8px 16px}.step{gap:6px}.step i{width:44px}.spot b{max-width:132px}
+#shop.open #panels{display:block}#shop.open .pan:not(.lit){display:none}#shop.open .pan.lit{height:min(125vw,640px)}#shop.open .lit .fig{left:64%;height:100%}
+.ttl{font-size:clamp(34px,11vw,72px);top:auto;bottom:24px;left:16px;transform:none}#shop.open #bar{display:none}
+#bk{bottom:auto;top:0;height:50px;padding:0 18px;transform:translateY(-100%)}
+#side{position:static;width:auto;transform:none;display:none}#shop.open #side{display:flex;animation:rise .5s}#big{height:270px}}
+@media(max-width:560px){#bar{grid-template-columns:1fr auto}#bar strong{display:none}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+</style>
+<section id="shop" aria-label="Shop the tee">
+  <div id="panels"></div>
+  <div id="bar"><button id="disc">Discover more</button><strong>eat fufu.</strong><div class="step"><span id="no">1</span><i><u id="pos"></u></i><span>6</span><button id="prev" aria-label="Previous look">←</button><button id="next" aria-label="Next look">→</button></div></div>
+  <button id="bk">← Back</button>
+  <aside id="side" aria-label="Order this tee">
+    <div><h2>Eat Fufu tee</h2><p class="pr">₦25,000</p></div>
+    <div id="box"><canvas id="big" role="img" aria-label="Tee you can drag to spin"></canvas><fieldset id="fSide" aria-label="View"></fieldset></div>
+    <fieldset id="fCol"><legend>Colour: <span id="cn"></span></legend></fieldset>
+    <fieldset id="fSize"><legend>Size</legend></fieldset>
+    <div class="buy"><div class="qty"><button id="less" aria-label="Fewer">−</button><output id="q">1</output><button id="more" aria-label="More">+</button></div><button class="pill dark" id="add">Add to bag</button></div><a class="pill line-b" id="selar" href="https://selar.com/b954x5v564" target="_blank" rel="noopener">Pay online with Selar</a>
+    <p id="say" role="status"></p>
+  </aside>
+</section>
+
+<style>
+#order{background:var(--yel);display:grid;grid-template-columns:minmax(0,1.100fr) minmax(0,1fr);align-items:center}
+#order>img{width:100%;height:100%;min-height:360px;object-fit:cover}
+#order>div{padding:clamp(34px,5vw,72px) max(16px,5vw)}#order ol{list-style:none;margin:22px 0 26px;padding:0}#order li{padding:14px 0;border-top:2px solid var(--ink)}#order li b{display:block;font-size:20px}
+footer{background:var(--ink);color:#fff;padding:44px max(16px,3vw) 28px;overflow:hidden}
+footer strong{display:block;font:italic 800 clamp(46px,14.6vw,226px)/1 Montserrat,Arial,sans-serif;letter-spacing:-.06em;color:var(--cri);text-align:center;margin-bottom:22px;white-space:nowrap}
+footer div{text-align:center;font-weight:600}
+@media(max-width:760px){#order{grid-template-columns:minmax(0,1fr)}#order>img{min-height:0;height:260px}}
+</style>
+<section id="order">
+  <img src="img/flat.webp" alt="Black Eat Fufu tee laid flat beside its hanging pack">
+  <div><h2>Order your tee</h2>
+    <ol><li><b>Choose</b>Pick your colour, size and how many.</li><li><b>Send</b>Your bag becomes a ready-written WhatsApp message.</li><li><b>Confirm</b>We reply with the delivery cost and how to pay.</li></ol>
+    <button class="pill dark" data-open="1">Start your order</button> <a class="pill line-b"  href="https://selar.com/b954x5v564" target="_blank" rel="noopener">Pay online with Selar</a></div>
+</section>
+<footer><strong aria-hidden="true">EAT FUFU.</strong><div><a href="https://wa.me/2347065400719">WhatsApp 0706 540 0719</a></div></footer>
+
+<style>
+dialog{border:0;padding:0;color:var(--ink);max-width:none;max-height:none}
+.x{position:fixed;z-index:5;top:12px;right:12px;width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;font-size:24px;line-height:1}
+#bag{position:fixed;inset:0 0 0 auto;margin:0;width:min(420px,100%);height:100%;background:#fff}#bag::backdrop{background:#0008}#bag[open]{animation:slide .3s ease-out}@keyframes slide{from{transform:translateX(100%)}}
+#bag>div{min-height:100%;display:flex;flex-direction:column;padding:22px 20px}#bag h2{font-size:30px;line-height:38px}#lines{flex:1;margin-top:18px}
+.line{display:grid;grid-template-columns:78px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #0002;font-size:15px}.line img{width:78px;height:69px;background:#eceaea}.line .qty{border-width:1px;width:max-content;margin-top:6px}.line .qty button{height:44px}
+.tot{display:flex;justify-content:space-between;font-size:20px;font-weight:700;padding:16px 0 10px}#bag small{font-size:14px;margin-top:10px}
+</style>
+<dialog id="bag" aria-label="Your bag"><div><button class="x" data-close aria-label="Close bag">×</button><h2>Your bag</h2><div id="lines"></div><div id="pay"></div></div></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],PRICE=25000,PHONE='2347065400719',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const naira=n=>'₦'+n.toLocaleString('en-NG');
+// 44 real turntable angles per colour, 7 across: 0 front, 19 back
+const CW=600,CH=530,FRONT=0,BACK=19,sheet={};
+const NAMES={rose:'Dusty rose',purple:'Purple',red:'Deep red',white:'White',black:'Black'};
+// each colour's angles load the first time it is needed; the small thumbnail stands in until then
+const load=(c,then)=>{let i=sheet[c];if(!i){i=sheet[c]=new Image;i.src=`img/tee-${c}.webp`;i.p=i.decode().then(()=>i.ok=1,()=>{})}if(then)i.p.then(then);return i};
+function tee(cv,colour,f){
+  const d=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight;if(!w)return;
+  if(cv.width!==Math.round(w*d)||cv.height!==Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
+  const s=load(colour);if(!s.ok){s.p.then(()=>{if(cv===$('#big'))tee(cv,st.c,st.f)});return}
+  const g=cv.getContext('2d');g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);f=((Math.round(f)%44)+44)%44;
+  g.drawImage(s,f%7*CW,(f/7|0)*CH,CW,CH,0,0,w,w*CH/CW);
+}
+// ---- glass ripple between two layers
+function ripple(box,layer,ring,x,y,done){
+  const r=box.getBoundingClientRect(),R=Math.hypot(Math.max(x,r.width-x),Math.max(y,r.height-y))*1.350,t0=performance.now(),T=calm?1:1100;
+  ring.style.width=ring.style.height='200px';
+  const step=t=>{const u=Math.min((t-t0)/T,1),e=u*u*(3-2*u),q=R*e;layer.style.clipPath=`circle(${q*.82}px at ${x}px ${y}px)`;ring.style.opacity=u<1?Math.min(1,u*8):0;ring.style.transform=`translate(${x-100}px,${y-100}px) scale(${q/100})`;u<1?requestAnimationFrame(step):done()};requestAnimationFrame(step);
+}
+// ---- hero
+{const h=$('#hero'),A=h.querySelector('.a'),B=h.querySelector('.b');let top=B,under=A,busy=0,auto=0;
+ const go=(x,y)=>{if(busy)return;busy=1;top.style.zIndex=2;under.style.zIndex=1;h.querySelector('.glass').style.zIndex=2;ripple(h,top,h.querySelector('.glass'),x,y,()=>{top.style.clipPath='none';[top,under]=[under,top];top.style.clipPath='circle(0 at 50% 50%)';top.style.zIndex=2;busy=0})};
+ h.addEventListener('click',e=>{if(e.target.closest('a'))return;auto=9;const r=h.getBoundingClientRect(),s=e.target.closest('.sw');s&&!e.detail?go(r.width/2,r.height/3):go(e.clientX-r.left,e.clientY-r.top)});
+ let seen=true;const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(h);
+ if(!calm)setInterval(()=>{if(auto-->0||!seen||document.hidden)return;go(h.clientWidth*.5,h.clientHeight*.4)},5500);
+ h.addEventListener('pointermove',e=>{if(calm||e.pointerType!=='mouse')return;const u=e.clientX/innerWidth-.5;h.querySelectorAll('.scene i').forEach(n=>n.style.marginLeft=-u*50+'px');h.querySelectorAll('.scene .l').forEach(n=>n.style.marginLeft=u*26+'px');h.querySelectorAll('.scene .r').forEach(n=>n.style.marginRight=-u*26+'px')});}
+// ---- photo panels: c wall colour, ink = dark title on a pale wall, spots [x%,y%,label] on the photo
+const looks=[
+ {c:'#3b3b3c',img:4,tee:'rose',t:['eat fufu','in rose'],alt:'Woman wearing the dusty rose Eat Fufu tee',spots:[[48,37.5,'The backflip, front and centre'],[38.5,27.5,'EAT FUFU. across the back too','back']]},
+ {c:'#e4a02a',img:1,tee:'purple',t:['eat fufu','in purple'],alt:'Man wearing the purple Eat Fufu tee',spots:[[48,35,'The backflip, front and centre'],[38.5,27.5,'EAT FUFU. across the back too','back']]},
+ {c:'#a4532d',img:6,tee:'white',t:['eat fufu','feel good'],alt:'Woman with her hand on her hip wearing the white Eat Fufu tee',spots:[[48.5,37,'The backflip, front and centre'],[37.5,28,'EAT FUFU. across the back too','back']]},
+ {c:'#cfcfce',ink:1,img:5,tee:'red',t:['eat fufu','in red'],alt:'Man wearing the deep red Eat Fufu tee',spots:[[48.5,36,'The backflip, front and centre'],[38.5,27.5,'EAT FUFU. across the back too','back']]},
+ {c:'#93bccb',ink:1,img:3,tee:'white',t:['eat fufu','in white'],alt:'Young woman wearing the white Eat Fufu tee',spots:[[49,35.5,'The backflip, front and centre'],[38.5,27.5,'EAT FUFU. across the back too','back']]},
+ {c:'#efefef',ink:1,img:2,tee:'black',t:['eat fufu','in black'],alt:'Boy wearing the black Eat Fufu tee',spots:[[49.5,37,'The backflip, front and centre'],[38.5,27.5,'EAT FUFU. across the back too','back']]}];
+const shop=$('#shop'),box=$('#panels'),big=$('#big');
+box.innerHTML=looks.map(l=>`<div class="pan${l.ink?' ink':''}" style="background:${l.c}"><div class="fig"><img src="img/look${l.img}.webp" alt="${l.alt}">${l.spots.map(s=>`<button class="spot" tabindex="-1" style="left:${s[0]}%;top:${s[1]}%" data-side="${s[3]||'front'}" aria-label="${s[2]}"><b>${s[2]}</b></button>`).join('')}</div><p class="ttl" aria-hidden="true"><span>${l.t[0]}</span><span>${l.t[1]}</span></p><button class="hit" aria-label="Open: ${l.t.join(' ')}, ${l.tee} tee"></button></div>`).join('');
+const pans=[...box.children];let lit=-1,opened=false;
+function light(i){lit=i;pans.forEach((p,k)=>p.classList.toggle('lit',k===i));$('#no').textContent=i+1;$('#pos').style.transform=`translateX(${i*100}%)`}
+const st={c:'black',s:'',q:1,f:0};let side='front',sp=0;
+const opts=(id,list,get,set,face)=>{const f=$(id),had=[...f.querySelectorAll('button')].indexOf(document.activeElement);f.querySelectorAll('button').forEach(b=>b.remove());list.forEach(([v,l],i)=>{const b=document.createElement('button');b.type='button';b.className='opt';if(face){const m=new Image;m.src=`img/thumb-${v}.webp`;m.alt='';b.append(m);b.setAttribute('aria-label',l);b.title=l}else b.textContent=l;b.setAttribute('aria-pressed',get()===v);b.onclick=()=>{set(v);draw()};f.append(b);if(i===had)b.focus({preventScroll:true})})};
+const facing=()=>{const f=((st.f%44)+44)%44;return f<7||f>37?'front':f>13&&f<27?'back':''};
+function draw(){$('#cn').textContent=NAMES[st.c];opts('#fSide',[['front','Front'],['back','Back']],()=>side,v=>spin(v));opts('#fCol',Object.entries(NAMES),()=>st.c,v=>{st.c=v;$('#cn').textContent=NAMES[v]},1);opts('#fSize',['S','M','L','XL','XXL'].map(s=>[s,s]),()=>st.s,v=>{st.s=v;$('#say').textContent=''});$('#q').textContent=st.q;tee(big,st.c,st.f)}
+function spin(v,full){side=v;const goal=v==='back'?BACK:FRONT,f=((st.f%44)+44)%44;let d=goal-f;if(d>22)d-=44;if(d<-22)d+=44;if(full)d+=44;const t0=performance.now(),id=++sp,T=calm?1:full?1300:650;const s=t=>{if(id!==sp)return;const u=Math.max(0,Math.min((t-t0)/T,1));st.f=f+d*(1-(1-u)**3);tee(big,st.c,st.f);if(u<1)requestAnimationFrame(s)};requestAnimationFrame(s)}
+function open(i,back){const l=looks[i],was=opened;light(i);opened=true;shop.classList.add('open');pans.forEach((p,k)=>{p.querySelector('.hit').tabIndex=-1;p.querySelectorAll('.spot').forEach(s=>{s.tabIndex=k===i?0:-1;s.classList.remove('on')})});st.c=l.tee;st.q=1;$('#say').textContent='';side=back||'front';draw();spin(side,1);shop.scrollIntoView({behavior:calm?'auto':'smooth'});if(!was)$('#bk').focus({preventScroll:true})}
+function shut(){if(!opened)return;opened=false;shop.classList.remove('open');pans.forEach(p=>{p.querySelector('.hit').tabIndex=0;p.querySelectorAll('.spot').forEach(s=>s.tabIndex=-1)});pans[lit].querySelector('.hit').focus({preventScroll:true})}
+pans.forEach((p,i)=>{p.addEventListener('pointerenter',e=>{if(!opened&&e.pointerType==='mouse')light(i)});const h=p.querySelector('.hit');h.addEventListener('focus',()=>{if(!opened&&h.matches(':focus-visible'))light(i)});h.onclick=()=>open(i);
+ p.querySelectorAll('.spot').forEach(s=>s.onclick=()=>{p.querySelectorAll('.spot').forEach(o=>o.classList.toggle('on',o===s));side=s.dataset.side;draw();spin(side,1)})});
+const go4=d=>light((lit+d+looks.length)%looks.length);
+$('#prev').onclick=()=>go4(-1);$('#next').onclick=()=>go4(1);$('#disc').onclick=()=>open(lit);$('#bk').onclick=shut;
+addEventListener('keydown',e=>{if($('#bag').open)return;if(e.key==='Escape')shut();else if(!opened&&document.activeElement.classList.contains('hit')&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();go4(e.key==='ArrowRight'?1:-1);pans[lit].querySelector('.hit').focus()}});
+light(0);
+big.addEventListener('pointerdown',e=>{sp++;big.setPointerCapture(e.pointerId);let x=e.clientX;const m=v=>{st.f-=(v.clientX-x)/7;x=v.clientX;tee(big,st.c,st.f)},u=()=>{big.removeEventListener('pointermove',m);big.removeEventListener('pointerup',u);big.removeEventListener('pointercancel',u);side=facing();draw()};big.addEventListener('pointermove',m);big.addEventListener('pointerup',u);big.addEventListener('pointercancel',u)});
+$('#less').onclick=()=>{st.q=Math.max(1,st.q-1);draw()};$('#more').onclick=()=>{st.q=Math.min(50,st.q+1);draw()};
+$$('[data-open]').forEach(b=>b.onclick=()=>open(+b.dataset.open,b.dataset.back?'back':''));
+$('#bag').addEventListener('click',e=>{if(e.target.id==='bag'||e.target.closest('[data-close]'))$('#bag').close()});
+// ---- bag
+let bag=[];try{bag=(JSON.parse(localStorage.getItem('fufu-bag'))||[]).filter(l=>l.c in NAMES&&/^(S|M|L|XL|XXL)$/.test(l.s)&&l.q>0)}catch{}
+function keep(){try{localStorage.setItem('fufu-bag',JSON.stringify(bag))}catch{}
+ const n=bag.reduce((a,l)=>a+l.q,0),sum=n*PRICE;$('#count').textContent=n;
+ $('#lines').innerHTML=bag.length?bag.map((l,i)=>`<div class="line"><img src="img/thumb-${l.c}.webp" alt=""><div><b>${NAMES[l.c]} tee, ${l.s}</b><div class="qty"><button data-i="${i}" data-d="-1" aria-label="One fewer">−</button><output>${l.q}</output><button data-i="${i}" data-d="1" aria-label="One more">+</button></div></div><b>${naira(l.q*PRICE)}</b></div>`).join(''):'<p>Nothing here yet. Pick a look and choose your size.</p>';
+ const msg=`Hello, I would like to order the EAT FUFU. tee:\n${bag.map(l=>`- ${l.q} x ${NAMES[l.c]}, size ${l.s}`).join('\n')}\nTotal: ${naira(sum)} (before delivery)\nMy delivery address: `;
+ $('#pay').innerHTML=bag.length?`<div class="tot"><span>Total</span><span>${naira(sum)}</span></div><a class="pill dark" style="width:100%" href="https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">Send order on WhatsApp</a><a class="pill line-b" style="width:100%;margin-top:8px" href="https://selar.com/b954x5v564" target="_blank" rel="noopener">Pay online with Selar</a><br><small>On Selar, choose your size and colour again. Delivery is added when we reply. If WhatsApp doesn't open, message 0706 540 0719.</small>`:'';
+}
+$('#lines').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const l=bag[b.dataset.i];l.q+=+b.dataset.d;if(l.q<1)bag.splice(b.dataset.i,1);keep()};
+$('#bagBtn').onclick=()=>{$('#bag').showModal()};
+$('#add').onclick=()=>{if(!st.s){$('#say').textContent='Choose a size first.';return}const l=bag.find(l=>l.c===st.c&&l.s===st.s);l?l.q+=st.q:bag.push({c:st.c,s:st.s,q:st.q});keep();$('#bag').showModal()};
+keep();
+let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;if(opened)draw()});
+}
+</script>
+</body>
+</html>

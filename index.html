@@ -195,7 +195,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],PRI
 const naira=n=>'₦'+n.toLocaleString('en-NG');
 // 44 real turntable angles per colour, 7 across: 0 front, 19 back
 const CW=600,CH=530,FRONT=0,BACK=19,sheet={};
-const NAMES={rose:'Dusty rose',purple:'Purple',red:'Deep red',white:'White',black:'Black'};
+const NAMES={rose:'Pink',purple:'Purple',red:'Deep red',white:'White',black:'Black'};
 // each colour's angles load the first time it is needed; the small thumbnail stands in until then
 const load=(c,then)=>{let i=sheet[c];if(!i){i=sheet[c]=new Image;i.src=`tee-${c}.webp`;i.p=i.decode().then(()=>i.ok=1,()=>{})}if(then)i.p.then(then);return i};
 function tee(cv,colour,f){
@@ -220,7 +220,7 @@ function ripple(box,layer,ring,x,y,done){
  h.addEventListener('pointermove',e=>{if(calm||e.pointerType!=='mouse')return;const u=e.clientX/innerWidth-.5;h.querySelectorAll('.scene i').forEach(n=>n.style.marginLeft=-u*50+'px');h.querySelectorAll('.scene .l').forEach(n=>n.style.marginLeft=u*26+'px');h.querySelectorAll('.scene .r').forEach(n=>n.style.marginRight=-u*26+'px')});}
 // ---- photo panels: c wall colour, ink = dark title on a pale wall, spots [x%,y%,label] on the photo
 const looks=[
- {c:'#cacccf',ink:1,img:'p1',tee:'rose',t:['eat fufu','in rose'],alt:'Woman in sunglasses wearing the dusty rose Eat Fufu tee',spots:[[50,44,'The backflip, front and centre'],[35,34,'EAT FUFU. across the back too','back']]},
+ {c:'#cacccf',ink:1,img:'p1',tee:'rose',t:['eat fufu','in pink'],alt:'Woman in sunglasses wearing the pink Eat Fufu tee',spots:[[50,44,'The backflip, front and centre'],[35,34,'EAT FUFU. across the back too','back']]},
  {c:'#a0b9d7',ink:1,img:'p2',tee:'purple',t:['eat fufu','in purple'],alt:'Man in sunglasses wearing the purple Eat Fufu tee',x:'62%',h:'113%',spots:[[53.4,55,'The backflip, front and centre'],[36,38,'EAT FUFU. across the back too','back']]},
  {c:'#cebaa1',ink:1,img:'p3',tee:'white',t:['eat fufu','in white'],alt:'Smiling woman with her arms up, white Eat Fufu tee under a denim jacket',x:'77%',spots:[[52.7,52,'The backflip, front and centre'],[28.5,32,'EAT FUFU. across the back too','back']]},
  {c:'#dfdee4',ink:1,img:'p4',tee:'red',t:['eat fufu','in red'],alt:'Man touching his cap, wearing the deep red Eat Fufu tee',x:'74%',spots:[[49,61,'The backflip, front and centre'],[27,42.5,'EAT FUFU. across the back too','back']]},

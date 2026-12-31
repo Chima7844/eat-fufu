@@ -86,7 +86,7 @@ nav{display:flex;gap:clamp(12px,2vw,26px)}nav a{text-decoration:none;padding:10p
 <section id="details" aria-label="Details">
   <img src="g1.webp" width="1100" height="1652" alt="Hands framing the backflip artwork on a black Eat Fufu tee">
   <img src="g2.webp" width="1100" height="1652" alt="Man showing EAT FUFU. across the back of a black tee, woman on a sofa in the white tee">
-  <img src="g3.webp" width="1100" height="1956" alt="Man in a cream Eat Fufu tee on a red floor">
+  <img src="g3.webp" width="1100" height="1956" alt="Man in the white Eat Fufu tee on a red floor">
   <img src="g4.webp" width="1100" height="1375" alt="Black Eat Fufu tee packed in its hanging sleeve">
 </section>
 
@@ -117,7 +117,7 @@ nav{display:flex;gap:clamp(12px,2vw,26px)}nav a{text-decoration:none;padding:10p
 #bar{position:absolute;z-index:5;left:4.5%;right:4.5%;bottom:0;background:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:10px 26px;min-height:74px;transition:transform .5s,visibility .5s}
 #bar>button{justify-self:start;font-weight:700;font-size:14px;min-height:44px;text-decoration:underline;text-underline-offset:5px;padding:0;text-align:left}
 #bar strong{font-weight:800;font-size:clamp(22px,2.6vw,32px);letter-spacing:-.05em;color:var(--cri);white-space:nowrap}
-.step{justify-self:end;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}.step i{display:block;width:90px;height:3px;background:#0002}.step u{display:block;height:100%;width:16.667%;background:var(--ink);transition:transform .4s}
+.step{justify-self:end;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}.step i{display:block;width:90px;height:3px;background:#0002}.step u{display:block;height:100%;width:20%;background:var(--ink);transition:transform .4s}
 .step button{width:44px;height:44px;font-size:20px;font-weight:600;padding:0}
 #bk{position:absolute;z-index:6;left:0;bottom:0;background:#fff;font-weight:700;padding:0 26px;height:62px;transform:translateY(100%);transition:transform .4s;visibility:hidden}
 #side{position:absolute;z-index:4;top:0;right:0;bottom:0;width:var(--side);background:#fff;transform:translateX(100%);visibility:hidden;transition:transform .75s var(--ez),visibility 0s .75s;overflow:auto;padding:22px 26px 24px;display:flex;flex-direction:column;gap:13px}
@@ -150,7 +150,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}legend{
 <div id="pick"><h2>Pick your tee</h2><p>Tap any look to see the price, colours and sizes.</p></div>
 <section id="shop" aria-label="Shop the tee">
   <div id="panels"></div>
-  <div id="bar"><button id="disc">See price and sizes</button><strong>eat fufu.</strong><div class="step"><span id="no">1</span><i><u id="pos"></u></i><span>6</span><button id="prev" aria-label="Previous look">←</button><button id="next" aria-label="Next look">→</button></div></div>
+  <div id="bar"><button id="disc">See price and sizes</button><strong>eat fufu.</strong><div class="step"><span id="no">1</span><i><u id="pos"></u></i><span>5</span><button id="prev" aria-label="Previous look">←</button><button id="next" aria-label="Next look">→</button></div></div>
   <button id="bk">← Back</button>
   <aside id="side" aria-label="Order this tee">
     <div><h2>Eat Fufu tee</h2><p class="pr">₦25,000</p></div>
@@ -224,8 +224,7 @@ const looks=[
  {c:'#a0b9d7',ink:1,img:'p2',tee:'purple',t:['eat fufu','in purple'],alt:'Man in sunglasses wearing the purple Eat Fufu tee',x:'62%',h:'113%',spots:[[53.4,55,'The backflip, front and centre'],[36,38,'EAT FUFU. across the back too','back']]},
  {c:'#cebaa1',ink:1,img:'p3',tee:'white',t:['eat fufu','in white'],alt:'Smiling woman with her arms up, white Eat Fufu tee under a denim jacket',x:'77%',spots:[[52.7,52,'The backflip, front and centre'],[28.5,32,'EAT FUFU. across the back too','back']]},
  {c:'#dfdee4',ink:1,img:'p4',tee:'red',t:['eat fufu','in red'],alt:'Man touching his cap, wearing the deep red Eat Fufu tee',x:'74%',spots:[[49,61,'The backflip, front and centre'],[27,42.5,'EAT FUFU. across the back too','back']]},
- {c:'#f8f8f8',ink:1,img:'p5',tee:'black',t:['eat fufu','in black'],alt:'Woman with locs wearing the black Eat Fufu tee',spots:[[49.6,57,'The backflip, front and centre'],[27,46,'EAT FUFU. across the back too','back']]},
- {c:'#cdcccc',ink:1,img:'p6',tee:'red',t:['eat fufu','feel good'],alt:'Smiling woman wearing the deep red Eat Fufu tee',spots:[[51.6,42.5,'The backflip, front and centre'],[31,32,'EAT FUFU. across the back too','back']]}];
+ {c:'#f8f8f8',ink:1,img:'p5',tee:'black',t:['eat fufu','in black'],alt:'Woman with locs wearing the black Eat Fufu tee',spots:[[49.6,57,'The backflip, front and centre'],[27,46,'EAT FUFU. across the back too','back']]}];
 const shop=$('#shop'),box=$('#panels'),big=$('#big');
 box.innerHTML=looks.map(l=>`<div class="pan${l.ink?' ink':''}" style="background:${l.c};--x:${l.x||'66%'};--h:${l.h||'98%'}"><div class="fig"><img src="${l.img}.webp" alt="${l.alt}">${l.spots.map(s=>`<button class="spot" tabindex="-1" style="left:${s[0]}%;top:${s[1]}%" data-side="${s[3]||'front'}" aria-label="${s[2]}"><b>${s[2]}</b></button>`).join('')}</div><p class="ttl" aria-hidden="true"><span>${l.t[0]}</span><span>${l.t[1]}</span></p><span class="cta" aria-hidden="true">Shop this tee</span><button class="hit" aria-label="Open: ${l.t.join(' ')}, ${l.tee} tee"></button></div>`).join('');
 const pans=[...box.children];let lit=-1,opened=false;
